@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>billy is silly</title>
+  <link rel="icon" type="image/x-icon" href="seal.ico">
+  <style>
+    body {
+      background-color: black;
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      font-family: sans-serif;
+    }
+    .container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      max-width: 80%;
+      max-height: 80%;
+    }
+    img {
+      max-width: 100%;
+      max-height: 70vh;
+      object-fit: contain;
+    }
+    p {
+      margin-top: 10px;
+      font-size: 14px;
+      color: #ccc;
+    }
+	b {
+		margin-top: 10px;
+      font-size: 10px;
+      color: #292929;
+	  }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <p>my favourite videos</p>
+	  <video id="randomVideo" controls autoplay muted playsinline width="640"></video>
+	<b>refresh for a new video</b>
+	  <script>
+  const videoLinks = [
+    "https://video.kierago.com/1%EF%BC%8F3%EF%BC%8F5pcs%20Adjuster%20Children%20Kid%20Car%20Safety%20Belt%20Universal%20Car%20Baby%20Safety%20Seat%20Strap%20Belt%20Buckle%20Seat%20-%20YUExpress%20(1080p%2C%20h264).mp4",
+    "https://video.kierago.com/5r76tf657.mp4",
+	"https://video.kierago.com/%3D%3D%3D%3DGabber%20%2C%20HAKKEN%2C%20Oldskool%3D%3D%3D%3D%3D.mp4",
+	"https://video.kierago.com/AQPglsAWJAtFcWSIvX45OUvEfARPI-_ZVeHqba6s2eyxFJBMG5zg1_Hr0QtfT_ccMRQZ8rTijbsHqWw4e7loQq67oM_4FVaiWj__8qQ.mp4",
+	"https://video.kierago.com/CHEESASAURAUS%20REX.mp4",
+	"https://video.kierago.com/Hahaha%20so%20funny%20-%20Sudip%20Sedhai%20(360p%2C%20h264).mp4",
+	"https://video.kierago.com/How%20does%20he%20dance%20like%20that.mp4",
+	"https://video.kierago.com/STEVE%20CAUGHT%20DANCING%20%EF%BD%9C%20Platabush%20Animation%20-%20PlataBush%20(720p%2C%20h264)_2.mp4",
+	"https://video.kierago.com/Seal%20Says%20%E2%80%9CWa%E2%80%9D%20-%20Terrible%20Username%20Amirite%EF%BC%9F%20(480P%2C%20H264).mp4",
+	"https://video.kierago.com/Six%20Boogers%20And%20Nine%20Toenail%20Clippings.mp4",
+	"https://video.kierago.com/Sus%20Slibdeshowe(1).mp4",
+	"https://video.kierago.com/WERWERWER.mp4",
+	"https://video.kierago.com/Waschanlage.mp4",
+	"https://video.kierago.com/Zeehonden.mp4",
+	"https://video.kierago.com/dady.mp4",
+	"https://video.kierago.com/hulk%20kid%20has%20a%20stoker%20gir.mp4",
+	"https://video.kierago.com/lego%20gta.mp4",
+	"https://video.kierago.com/rae(%40hedshel)_1.mp4"
+  ];
+  const videoEl = document.getElementById("randomVideo");
+  const randomIndex = Math.floor(Math.random() * videoLinks.length);
+  videoEl.src = videoLinks[randomIndex];
+  videoEl.load();
+</script>
+  </div>
+</body>
+</html>
